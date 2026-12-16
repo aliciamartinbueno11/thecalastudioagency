@@ -92,7 +92,7 @@ export function Footer() {
             © <CurrentYear initial={new Date().getFullYear()} /> Cala Studio
           </p>
           <p className="label">
-            {site.coordinates.lat} · {site.coordinates.lng} — {site.location}
+            {site.location}
           </p>
         </div>
       </div>

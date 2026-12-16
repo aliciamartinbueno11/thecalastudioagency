@@ -88,9 +88,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
           <a href={`mailto:${site.email}`} className="text-ink underline-offset-4 hover:underline">
             {site.email}
           </a>
-          <span className="label">
-            {site.coordinates.lat} · {site.coordinates.lng}
-          </span>
+          <span className="label">Nerja</span>
         </div>
       </div>
     </div>

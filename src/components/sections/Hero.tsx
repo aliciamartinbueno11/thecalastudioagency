@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { cta, site } from "@/data/site";
+import { cta } from "@/data/site";
 import { formatPrice, services } from "@/data/services";
 import { vars } from "@/lib/style";
 import { ButtonLink } from "@/components/ui/Button";
@@ -12,10 +12,7 @@ export function Hero() {
         {/* Línea de metadatos */}
         <div className="label hero-rise flex items-center justify-between gap-4 border-b border-line pb-4 text-mute">
           <span>Agencia de marketing en Nerja</span>
-          <span className="hidden sm:inline">Axarquía y Málaga</span>
-          <span className="tabular">
-            {site.coordinates.lat} <span className="hidden xs:inline">{site.coordinates.lng}</span>
-          </span>
+          <span>Axarquía y Málaga</span>
         </div>
 
         <h1

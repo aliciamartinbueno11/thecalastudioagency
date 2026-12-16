@@ -360,29 +360,6 @@
   }
 }
 
-/* Fig. 02 — retícula de decisiones */
-.dotfield .hit {
-  transition: fill 0.8s var(--ease-out-soft);
-}
-.dotfield .hit-ring {
-  opacity: 0;
-  transform-box: fill-box;
-  transform-origin: center;
-  transform: scale(0.4);
-  transition:
-    opacity 0.8s var(--ease-out-soft),
-    transform 0.8s var(--ease-out-soft);
-}
-.dotfield.is-visible .hit,
-html:not(.js) .dotfield .hit {
-  fill: var(--color-agua);
-}
-.dotfield.is-visible .hit-ring,
-html:not(.js) .dotfield .hit-ring {
-  opacity: 1;
-  transform: none;
-}
-
 /* Textos legales */
 .legal {
   font-size: 1.0625rem;

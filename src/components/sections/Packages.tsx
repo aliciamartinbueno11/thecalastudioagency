@@ -29,10 +29,11 @@ export function Packages() {
                 data-reveal
                 style={revealDelay(i * 120)}
                 className={cn(
-                  "flex flex-col rounded-3xl p-7 sm:p-9",
+                  "relative flex flex-col rounded-3xl p-7 sm:p-9",
                   dark ? "bg-ink text-cream" : "bg-paper text-ink",
                 )}
               >
+                {dark ? <p className="label absolute right-7 top-9 text-agua sm:right-9 sm:top-11">Recomendado</p> : null}
                 <h3 className="display text-[2.5rem]">{pkg.name}</h3>
                 <p className={cn("mt-3 text-[1.05rem] leading-snug", dark ? "text-cream/75" : "text-ink/75")}>
                   {pkg.tagline}

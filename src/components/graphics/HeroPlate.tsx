@@ -1,9 +1,8 @@
-import { site } from "@/data/site";
 import { cn } from "@/lib/cn";
 import { vars } from "@/lib/style";
 
 /**
- * Fig. 01 — La Cala del Cañuelo (Nerja) dentro del símbolo de Cala Studio:
+ * La Cala del Cañuelo (Nerja) dentro del símbolo de Cala Studio:
  * el marco con el cuarto de círculo aguamarina, y encima el rumbo de la carta náutica.
  *
  * Foto: «Cala del Cañuelo, Nerja, 1», Triedros, CC BY-SA 4.0, vía Wikimedia Commons.
@@ -78,20 +77,11 @@ export function HeroPlate({ className }: { className?: string }) {
         >
           <span className="size-1.5 rounded-full bg-white" />
         </span>
-        <span
-          className="hero-rise absolute -translate-y-1/2 rounded-full bg-cream px-3 py-1 text-[0.8125rem] font-medium text-ink"
-          style={{ left: `calc(${b.x}% + 1.6rem)`, top: `${(b.y / 125) * 100}%`, ...vars({ "--d": 1600 }) }}
-        >
-          Tu objetivo
-        </span>
       </div>
 
       <figcaption className="mt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 text-[0.85rem] text-mute">
         <span>
-          La Cala del Cañuelo, en Nerja. Nuestro punto de partida.{" "}
-          <span className="tabular">
-            {site.coordinates.lat} {site.coordinates.lng}
-          </span>
+          La Cala del Cañuelo, en Nerja. Nuestro punto de partida.
         </span>
         <span>
           Foto en duotono a partir de{" "}

@@ -1,7 +1,6 @@
 export const dynamic = "force-static";
 
 import { ImageResponse } from "next/og";
-import { site } from "@/data/site";
 
 export const alt = "Cala Studio — Marketing con cabeza.";
 export const size = { width: 1200, height: 630 };
@@ -36,9 +35,7 @@ export default function OpengraphImage() {
         />
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 22, letterSpacing: 3 }}>
           <span>CALA STUDIO</span>
-          <span style={{ color: "#62615c" }}>
-            {site.coordinates.lat} · {site.coordinates.lng}
-          </span>
+          <span style={{ color: "#62615c" }}>NERJA · AXARQUÍA · MÁLAGA</span>
         </div>
         <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", fontSize: 92, lineHeight: 1, letterSpacing: -3, fontWeight: 700 }}>
           <span>Marketing con cabeza.</span>

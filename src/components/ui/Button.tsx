@@ -26,6 +26,7 @@ const variants: Record<Variant, Record<Tone, string>> = {
   },
 };
 
+/** La flecha solo acompaña al botón principal: en los demás sería ruido repetido. */
 function ArrowBadge({ variant, tone }: { variant: Variant; tone: Tone }) {
   if (variant === "primary") {
     return (
@@ -41,9 +42,7 @@ function ArrowBadge({ variant, tone }: { variant: Variant; tone: Tone }) {
       </span>
     );
   }
-  return (
-    <Arrow className="size-3.5 transition-transform duration-300 ease-out-soft group-hover/btn:translate-x-1" />
-  );
+  return null;
 }
 
 type ButtonLinkProps = {

@@ -10,7 +10,6 @@ export const site = {
   email: "hola@thecalastudio.com",
   phone: "",
   // Coordenadas de Nerja redondeadas al minuto (~1,5 km): identifican el pueblo, no una dirección
-  coordinates: { lat: "36°44′N", lng: "3°52′O" },
   // Solo el pueblo: Cala Studio no tiene local abierto al público
   location: "Nerja, Málaga",
   address: { locality: "Nerja", region: "Málaga", country: "ES" },

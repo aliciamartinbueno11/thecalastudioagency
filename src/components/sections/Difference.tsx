@@ -1,5 +1,4 @@
 import { revealDelay } from "@/lib/style";
-import { DotField } from "@/components/graphics/DotField";
 
 export function Difference() {
   return (
@@ -25,13 +24,12 @@ export function Difference() {
           </span>
         </h2>
 
-        <div className="mt-20 grid gap-14 lg:mt-28 lg:grid-cols-12 lg:gap-8">
-          <DotField className="lg:col-span-7" />
-          <div data-reveal style={revealDelay(150)} className="lg:col-span-4 lg:col-start-9 lg:self-end">
+        <div className="mt-16 grid lg:mt-24 lg:grid-cols-12 lg:gap-8">
+          <div className="lg:col-span-6 lg:col-start-7">
             <span aria-hidden="true" className="mb-6 block h-px w-16 bg-agua" />
             <p className="text-xl leading-relaxed text-cream/85 sm:text-2xl">
-              Cala Studio combina estrategia, creatividad, datos y tecnología sin complicar lo que
-              puede ser sencillo.
+              Antes de proponerte nada, miramos qué tienes y qué te está funcionando. Si algo no
+              merece la pena, te lo decimos, aunque suponga menos trabajo para nosotros.
             </p>
           </div>
         </div>

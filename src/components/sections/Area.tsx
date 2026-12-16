@@ -91,7 +91,7 @@ export function Area() {
             })}
           </ol>
           <figcaption className="mt-8 flex flex-wrap justify-between gap-x-6 gap-y-1 text-[0.85rem] text-mute lg:mt-6">
-            <span>Fig. 02 — Rumbo oeste, de Nerja a Málaga.</span>
+            <span>De Nerja a Málaga, hacia el oeste.</span>
             <span>Distancias aproximadas desde Nerja por carretera.</span>
           </figcaption>
         </figure>

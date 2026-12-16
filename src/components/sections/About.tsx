@@ -24,19 +24,15 @@ export function About() {
             data-reveal
             className="display text-[clamp(3rem,9vw,7.5rem)] lg:col-span-9"
           >
-            Escuchar, pensar, ejecutar.
+            Sin capas ni intermediarios.
           </h2>
         </div>
 
         <div className="mt-16 grid gap-12 lg:mt-24 lg:grid-cols-12 lg:gap-8">
           <div data-reveal className="lg:col-span-4 lg:col-start-4">
             <p className="text-xl leading-snug text-ink">
-              Cala Studio nace de una forma sencilla de entender el marketing: escuchar primero,
-              pensar después y ejecutar con criterio.
-            </p>
-            <p className="mt-5 text-lg leading-relaxed text-ink/80">
-              Trabajamos muy cerca de cada cliente, sin capas ni intermediarios. Hablas con quien
-              hace el trabajo.
+              Trabajamos muy cerca de cada cliente. La persona que entiende tu negocio es la misma
+              que prepara las campañas, el contenido o la web.
             </p>
             <p className="mt-5 text-lg leading-relaxed text-ink/80">
               La transparencia no es un valor que colgamos en la web: es cómo funcionamos. Nunca
