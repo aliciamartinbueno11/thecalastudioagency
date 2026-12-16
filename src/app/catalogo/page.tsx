@@ -88,7 +88,7 @@ export default function CatalogoPage() {
       <Sheet tone="cream" folio="Servicios">
         <p className="text-[11pt] text-mute">Cala Studio</p>
         <h2 className="display mt-3 text-[40pt]">
-          Lo que hacemos, <span className="accent text-agua-deep">sin rodeos.</span>
+          Lo que hacemos, sin rodeos.
         </h2>
         <p className="mt-4 max-w-[150mm] text-[11pt] leading-relaxed text-ink/80">
           Puedes contratar algo concreto o dejarnos todo el marketing. En los dos casos, con un plan detrás.
@@ -117,7 +117,7 @@ export default function CatalogoPage() {
       {/* 4 · Paquetes y método */}
       <Sheet tone="paper" folio="Paquetes">
         <h2 className="display text-[40pt]">
-          Paquetes. <span className="accent text-agua-deep">Más por menos.</span>
+          Paquetes. Más por menos.
         </h2>
         <p className="mt-4 max-w-[150mm] text-[11pt] leading-relaxed text-ink/80">
           Los servicios que mejor funcionan juntos, en un solo precio.
@@ -128,7 +128,8 @@ export default function CatalogoPage() {
             const dark = pkg.featured;
             const base = pkg.price.once ?? pkg.price.monthly ?? 0;
             return (
-              <article key={pkg.slug} className={cn("flex flex-col rounded-2xl p-5", dark ? "bg-ink text-cream" : "bg-cream")}>
+              <article key={pkg.slug} className={cn("relative flex flex-col rounded-2xl p-5", dark ? "bg-ink text-cream" : "bg-cream")}>
+                {dark ? <p className="absolute right-5 top-6 text-[8pt] font-medium uppercase tracking-[0.08em] text-agua">Recomendado</p> : null}
                 <h3 className="display text-[20pt]">{pkg.name}</h3>
                 <p className={cn("mt-1.5 text-[9pt] leading-snug", dark ? "text-cream/75" : "text-ink/75")}>{pkg.tagline}</p>
                 <p className="display-wide mt-4 text-[17pt] tabular">{formatPackagePrice(pkg.price)}</p>
@@ -150,7 +151,7 @@ export default function CatalogoPage() {
         </div>
 
         <h3 className="display mt-12 text-[24pt]">
-          Cómo trabajamos. <span className="accent text-agua-deep">Siempre en este orden.</span>
+          Cómo trabajamos. Siempre en este orden.
         </h3>
         <ol className="mt-5 grid grid-cols-4 gap-5">
           {method.map((m) => (
@@ -166,7 +167,7 @@ export default function CatalogoPage() {
       {/* 5 · Contacto */}
       <Sheet tone="cream">
         <h2 className="display mt-[30mm] text-[52pt]">
-          ¿Tienes algo <span className="accent text-agua-deep">entre manos?</span>
+          ¿Tienes algo entre manos?
         </h2>
         <p className="mt-6 max-w-[130mm] text-[13pt] leading-relaxed text-ink/80">
           Cuéntanos qué necesitas. Te respondemos en menos de 48 horas laborables y, si tiene sentido, te
