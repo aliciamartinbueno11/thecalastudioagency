@@ -100,7 +100,7 @@ export default function CatalogoBodasPage() {
           {brand} · {weddingBrand.signature}
         </p>
         <h2 className="serif-display mt-4 text-[42pt]">
-          Una pieza <em className="text-sea">o el universo completo.</em>
+          Una pieza o el universo completo.
         </h2>
         <p className="mt-4 max-w-[150mm] text-[11pt] leading-relaxed text-umber/80">
           Todo lo gráfico y digital de vuestra boda. Elegid lo que necesitéis.
@@ -126,7 +126,7 @@ export default function CatalogoBodasPage() {
       {/* 4 · Paquetes y proceso */}
       <Sheet tone="sand" folio="Paquetes" brand={brand}>
         <h2 className="serif-display text-[42pt]">
-          Todo junto, <em className="text-sea">por bastante menos.</em>
+          Todo junto, por bastante menos.
         </h2>
         <div className="mt-8 grid grid-cols-3 gap-4">
           {weddingPackages.map((pkg) => {
@@ -134,6 +134,7 @@ export default function CatalogoBodasPage() {
             const separate = weddingPackageSeparate(pkg);
             return (
               <article key={pkg.id} className={cn("flex flex-col rounded-sm p-5", dark ? "bg-umber text-linen" : "bg-linen")}>
+                <p aria-hidden={!dark} className={cn("label-wide mb-2 text-[7.5pt]", dark ? "text-sand" : "invisible")}>Recomendado</p>
                 <h3 className="serif-display text-[21pt]">{pkg.name}</h3>
                 <p className={cn("mt-1.5 text-[9pt] leading-snug", dark ? "text-linen/75" : "text-umber/75")}>{pkg.tagline}</p>
                 <p className="serif-display mt-4 text-[24pt]">{eur(pkg.price)}</p>
@@ -154,7 +155,7 @@ export default function CatalogoBodasPage() {
         </div>
 
         <h3 className="serif-display mt-12 text-[26pt]">
-          Cuatro pasos, <em className="text-sea">sin complicaciones.</em>
+          Cuatro pasos, sin complicaciones.
         </h3>
         <ol className="mt-5 grid grid-cols-4 gap-5">
           {weddingProcess.map((p) => (
@@ -170,7 +171,7 @@ export default function CatalogoBodasPage() {
       {/* 5 · Contacto */}
       <Sheet tone="linen">
         <h2 className="serif-display mt-[30mm] text-[54pt] leading-[0.95]">
-          ¿Ya tenéis fecha? <em className="text-sea">Hablemos.</em>
+          ¿Ya tenéis fecha? Hablemos.
         </h2>
         <p className="mt-6 max-w-[130mm] text-[13pt] leading-relaxed text-umber/80">
           Contadnos cómo imagináis vuestra boda. Os respondemos en menos de 48 horas laborables con una
