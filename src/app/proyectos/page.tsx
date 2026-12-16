@@ -24,7 +24,7 @@ export default function ProyectosPage() {
         label="Proyectos"
         title={
           <>
-            Trabajo que se puede <span className="accent text-agua-deep">enseñar.</span>
+            Trabajo que se puede enseñar.
           </>
         }
         intro="Solo trabajo real, separado: marketing online para negocios y diseño para bodas."
@@ -43,7 +43,7 @@ export default function ProyectosPage() {
       <CTA
         title={
           <>
-            ¿El próximo, <span className="accent text-agua">el tuyo?</span>
+            ¿El próximo, el tuyo?
           </>
         }
         text="Cuéntanos qué necesitas y te respondemos con una propuesta clara y un precio cerrado."

@@ -3,7 +3,6 @@ import { cn } from "@/lib/cn";
 import { revealDelay } from "@/lib/style";
 
 type SectionHeadingProps = {
-  index: string;
   label: string;
   title: ReactNode;
   intro?: ReactNode;
@@ -14,11 +13,10 @@ type SectionHeadingProps = {
 };
 
 /**
- * Cabecera de sección: índice + etiqueta sobre una línea fina,
+ * Cabecera de sección: etiqueta sobre una línea fina,
  * titular grande y entradilla opcional.
  */
 export function SectionHeading({
-  index,
   label,
   title,
   intro,
@@ -38,12 +36,11 @@ export function SectionHeading({
         />
         <p
           className={cn(
-            "label mt-4 flex items-center gap-3",
+            "label mt-4",
             dark ? "text-mute-dark" : "text-mute",
           )}
         >
-          <span className={dark ? "text-agua" : "text-agua-ink"}>({index})</span>
-          <span>{label}</span>
+          {label}
         </p>
       </div>
       <Tag

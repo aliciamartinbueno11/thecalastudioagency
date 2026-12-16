@@ -25,12 +25,11 @@ export function WorkShowcase() {
     <section aria-labelledby="proyectos-title" className="py-24 lg:py-36">
       <div className="container-cala">
         <SectionHeading
-          index="04"
           label="Proyectos"
           id="proyectos-title"
           title={
             <>
-              Trabajo que se puede <span className="accent text-agua-deep">enseñar.</span>
+              Trabajo que se puede enseñar.
             </>
           }
           intro="Marketing online para negocios y diseño para bodas. Solo trabajo real."

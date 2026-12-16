@@ -45,7 +45,7 @@ export default function NosotrosPage() {
         label="Nosotros"
         title={
           <>
-            Escuchar primero. Pensar después. <span className="accent text-agua-deep">Ejecutar con criterio.</span>
+            Escuchar primero. Pensar después. Ejecutar con criterio.
           </>
         }
       />
@@ -53,7 +53,7 @@ export default function NosotrosPage() {
       <section aria-labelledby="historia" className="pb-24 lg:pb-36">
         <div className="container-cala grid gap-12 lg:grid-cols-12 lg:gap-8">
           <h2 id="historia" className="label text-mute lg:col-span-3">
-            <span className="text-agua-ink">(01)</span> Por qué existe Cala
+            Por qué existe Cala
           </h2>
           <div className="space-y-6 text-xl leading-relaxed text-ink/85 lg:col-span-6 lg:col-start-5">
             <p data-reveal>
@@ -67,7 +67,7 @@ export default function NosotrosPage() {
             </p>
             <p data-reveal className="display-wide text-[clamp(1.75rem,3vw,2.5rem)] leading-tight text-ink">
               Una cala es un sitio pequeño, resguardado y{" "}
-              <span className="accent text-agua-deep">fácil de reconocer.</span> Así queremos que sea
+              fácil de reconocer. Así queremos que sea
               trabajar con nosotros.
             </p>
           </div>
@@ -77,20 +77,18 @@ export default function NosotrosPage() {
       <section aria-labelledby="principios-title" className="bg-paper py-24 lg:py-36">
         <div className="container-cala">
           <SectionHeading
-            index="02"
             label="Principios"
             id="principios-title"
             title={
               <>
-                Cuatro ideas que <span className="accent text-agua-deep">no negociamos.</span>
+                Cuatro ideas que no negociamos.
               </>
             }
           />
           <ol className="mt-16 grid gap-px bg-line sm:grid-cols-2 lg:mt-24 lg:grid-cols-4">
             {principles.map((p, i) => (
               <li key={p.title} data-reveal style={revealDelay(i * 100)} className="bg-paper py-8 sm:p-8 lg:first:pl-0">
-                <span className="label text-agua-ink tabular">0{i + 1}</span>
-                <h3 className="display mt-6 text-[2.75rem]">{p.title}</h3>
+                <h3 className="display text-[2.75rem]">{p.title}</h3>
                 <p className="mt-4 leading-relaxed text-mute">{p.text}</p>
               </li>
             ))}
@@ -101,12 +99,11 @@ export default function NosotrosPage() {
       <section aria-labelledby="compromisos-title" className="py-24 lg:py-36">
         <div className="container-cala">
           <SectionHeading
-            index="03"
             label="Cómo trabajamos"
             id="compromisos-title"
             title={
               <>
-                Lo que puedes <span className="accent text-agua-deep">esperar.</span>
+                Lo que puedes esperar.
               </>
             }
             intro={`Nuestro método tiene cuatro pasos: ${method.map((m) => m.title.toLowerCase()).join(", ").replace(/, ([^,]*)$/, " y $1")}. Y estos compromisos.`}
@@ -120,7 +117,6 @@ export default function NosotrosPage() {
                 className="grid gap-2 border-b border-line py-7 md:grid-cols-12 md:gap-8"
               >
                 <dt className="display-wide text-[clamp(1.6rem,3vw,2.5rem)] md:col-span-6">
-                  <span className="label mr-4 align-middle text-agua-ink tabular">0{i + 1}</span>
                   {title}
                 </dt>
                 <dd className="text-lg leading-relaxed text-mute md:col-span-5 md:col-start-8 md:self-center">{text}</dd>

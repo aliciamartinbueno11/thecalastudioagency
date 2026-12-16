@@ -25,7 +25,7 @@ export default function BlogPage() {
         label="Blog"
         title={
           <>
-            Lo que nos preguntan, <span className="accent text-agua-deep">contado claro.</span>
+            Lo que nos preguntan, contado claro.
           </>
         }
         intro="Guías prácticas sobre marketing para negocios de la Axarquía y diseño de bodas. Con precios reales."

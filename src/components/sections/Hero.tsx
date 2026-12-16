@@ -27,8 +27,8 @@ export function Hero() {
             con <span className="accent text-agua-deep">cabeza.</span>
           </span>
           <span className="hero-slide block lg:pl-[8.3%]" style={vars({ "--d": 200 })}>
-            Creatividad <br className="lg:hidden" />
-            con <span className="accent text-agua-deep">intención.</span>
+            Hecho <br className="lg:hidden" />
+            en Nerja.
           </span>
         </h1>
 
@@ -36,8 +36,8 @@ export function Hero() {
           <div className="flex flex-col justify-between gap-10 lg:col-span-5">
             <div className="hero-slide" style={vars({ "--d": 360 })}>
               <p className="max-w-md text-lg leading-relaxed text-ink/80 sm:text-xl">
-                Estrategia, redes, publicidad y web para negocios de Nerja, la Axarquía y Málaga que
-                quieren hacer las cosas bien.
+                Estrategia, redes, publicidad y web para negocios de la Axarquía y Málaga que quieren
+                hacer las cosas bien. Hablas con quien hace el trabajo.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <ButtonLink href={cta.quote.href}>{cta.quote.label}</ButtonLink>

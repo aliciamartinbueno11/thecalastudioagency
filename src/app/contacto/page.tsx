@@ -11,7 +11,7 @@ export const metadata = pageMetadata({
 export default function ContactoPage() {
   return (
     <div className="[&>section]:bg-cream [&>section]:pt-12 lg:[&>section]:pt-20">
-      <ContactSection as="h1" index={null} />
+      <ContactSection as="h1" />
     </div>
   );
 }

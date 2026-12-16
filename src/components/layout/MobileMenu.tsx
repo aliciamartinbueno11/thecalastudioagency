@@ -75,7 +75,6 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
                 <span className="display text-[clamp(2.4rem,12vw,4rem)] transition-colors group-aria-[current=page]/nav:text-agua-deep">
                   {item.label}
                 </span>
-                <span className="label text-mute">0{i + 1}</span>
               </NavLink>
             </li>
           ))}

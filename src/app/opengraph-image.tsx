@@ -42,7 +42,7 @@ export default function OpengraphImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", fontSize: 92, lineHeight: 1, letterSpacing: -3, fontWeight: 700 }}>
           <span>Marketing con cabeza.</span>
-          <span style={{ color: "#159c8e" }}>Creatividad con intención.</span>
+          <span style={{ color: "#159c8e" }}>Hecho en Nerja.</span>
         </div>
       </div>
     ),

@@ -26,7 +26,7 @@ export default function ServiciosPage() {
         label="Servicios"
         title={
           <>
-            Seis servicios. <span className="accent text-agua-deep">Un solo plan.</span>
+            Seis servicios. Un solo plan.
           </>
         }
         intro="Puedes contratar algo concreto o dejarnos todo el marketing. Siempre empezamos por entender qué necesita el negocio."
@@ -65,11 +65,10 @@ export default function ServiciosPage() {
             className="grid scroll-mt-24 gap-8 border-t border-line py-14 lg:grid-cols-12 lg:gap-8 lg:py-20"
           >
             <div className="lg:col-span-5">
-              <p className="label text-agua-ink">{s.number} / 06</p>
               <h2
                 id={`${s.slug}-title`}
                 data-reveal
-                className="display mt-4 text-[clamp(2.75rem,6.5vw,5.5rem)]"
+                className="display text-[clamp(2.75rem,6.5vw,5.5rem)]"
               >
                 {s.name}
               </h2>
@@ -123,7 +122,7 @@ export default function ServiciosPage() {
       <section aria-labelledby="faq-title" className="bg-paper py-24 lg:py-32">
         <div className="container-cala grid gap-10 lg:grid-cols-12 lg:gap-8">
           <h2 id="faq-title" className="display text-[clamp(2.5rem,5vw,4.25rem)] lg:col-span-4">
-            Preguntas <span className="accent text-agua-deep">frecuentes.</span>
+            Preguntas frecuentes.
           </h2>
           <div className="border-t border-ink/20 lg:col-span-7 lg:col-start-6">
             {servicesFaq.map((item) => (

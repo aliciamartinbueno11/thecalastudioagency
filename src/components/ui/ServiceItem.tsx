@@ -12,7 +12,7 @@ export function ServiceItem({ service, index }: { service: Service; index: numbe
     <li data-reveal style={revealDelay(index * 70)} className="relative">
       <Link
         href={`/servicios#${service.slug}`}
-        className="group/item relative grid grid-cols-[2.5rem_1fr_auto] items-start gap-x-4 gap-y-3 border-t border-line py-7 sm:grid-cols-[3.5rem_1fr_auto] md:grid-cols-12 md:items-center md:gap-x-8 md:py-9"
+        className="group/item relative grid grid-cols-[1fr_auto] items-start gap-x-4 gap-y-3 border-t border-line py-7 md:grid-cols-12 md:items-center md:gap-x-8 md:py-9"
       >
         {/* Línea aguamarina que crece al hover */}
         <span
@@ -25,15 +25,11 @@ export function ServiceItem({ service, index }: { service: Service; index: numbe
           className="absolute inset-0 -z-10 origin-top scale-y-0 bg-paper transition-transform duration-500 ease-out-soft group-hover/item:scale-y-100"
         />
 
-        <span className="label pt-2 text-mute transition-colors group-hover/item:text-agua-ink md:col-span-1 md:pt-0">
-          {service.number}
-        </span>
-
-        <h3 className="display-wide text-[clamp(1.9rem,4.6vw,3.6rem)] transition-transform duration-500 ease-out-soft group-hover/item:translate-x-2 md:col-span-5">
+        <h3 className="display-wide text-[clamp(1.9rem,4.6vw,3.6rem)] transition-transform duration-500 ease-out-soft group-hover/item:translate-x-2 md:col-span-6">
           {service.name}
         </h3>
 
-        <span className="col-span-full col-start-2 max-w-md text-base leading-relaxed text-mute md:col-span-4 md:col-start-auto">
+        <span className="col-span-full col-start-1 max-w-md text-base leading-relaxed text-mute md:col-span-4 md:col-start-auto">
           {service.short}
           <span className="mt-3 flex flex-wrap gap-1.5 md:h-0 md:overflow-hidden md:opacity-0 md:transition-[height,opacity] md:duration-500 md:group-hover/item:h-7 md:group-hover/item:opacity-100">
             {service.tags.map((tag) => (
@@ -47,7 +43,7 @@ export function ServiceItem({ service, index }: { service: Service; index: numbe
           </span>
         </span>
 
-        <span className="col-start-3 row-start-1 grid size-11 place-items-center justify-self-end rounded-full border border-ink/15 transition-colors duration-500 ease-out-soft group-hover/item:border-agua group-hover/item:bg-agua md:col-span-2 md:col-start-auto md:row-start-auto md:size-14">
+        <span className="col-start-2 row-start-1 grid size-11 place-items-center justify-self-end rounded-full border border-ink/15 transition-colors duration-500 ease-out-soft group-hover/item:border-agua group-hover/item:bg-agua md:col-span-2 md:col-start-auto md:row-start-auto md:size-14">
           <Arrow
             direction="up-right"
             className="transition-transform duration-500 ease-out-soft group-hover/item:rotate-0"

@@ -3,10 +3,9 @@ import { ContactForm } from "@/components/ui/ContactForm";
 
 type ContactSectionProps = {
   as?: "h1" | "h2";
-  index?: string | null;
 };
 
-export function ContactSection({ as: Tag = "h2", index = "08" }: ContactSectionProps) {
+export function ContactSection({ as: Tag = "h2" }: ContactSectionProps) {
   // Como titular de página (h1) se muestra de inmediato: no espera a la animación de scroll
   const reveal = Tag === "h2" ? { "data-reveal": true } : {};
   return (
@@ -14,14 +13,14 @@ export function ContactSection({ as: Tag = "h2", index = "08" }: ContactSectionP
       <div className="container-cala grid gap-16 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-5">
           <p className="label flex items-center gap-3 text-mute">
-            {index ? <span className="text-agua-ink">({index})</span> : null} Contacto
+            Contacto
           </p>
           <Tag
             id="contacto-title"
             {...reveal}
             className="display mt-8 text-[clamp(3.25rem,9vw,7.5rem)]"
           >
-            ¿Tienes algo <span className="accent text-agua-deep">entre manos?</span>
+            ¿Tienes algo entre manos?
           </Tag>
           <p {...reveal} className="mt-8 max-w-sm text-xl leading-relaxed text-ink/80">
             Cuéntanos qué estás montando, qué quieres mejorar o qué no termina de funcionar.

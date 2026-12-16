@@ -11,7 +11,7 @@ export function Packages() {
       <div className="container-cala">
         <div className="grid gap-8 border-t border-line pt-14 lg:grid-cols-12 lg:gap-8 lg:pt-20">
           <h2 id="paquetes-title" data-reveal className="display text-[clamp(2.75rem,6.5vw,5.5rem)] lg:col-span-7">
-            Paquetes. <span className="accent text-agua-deep">Más por menos.</span>
+            Paquetes. Más por menos.
           </h2>
           <p data-reveal className="max-w-md self-end text-lg leading-relaxed text-ink/80 lg:col-span-4 lg:col-start-9">
             Los servicios que mejor funcionan juntos, en un solo precio. Pagas bastante menos que

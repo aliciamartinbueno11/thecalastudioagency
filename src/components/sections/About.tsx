@@ -16,7 +16,7 @@ export function About() {
           <div className="lg:col-span-3">
             <span aria-hidden="true" data-reveal="line" className="block h-px w-full bg-line" />
             <p className="label mt-4 text-mute">
-              <span className="text-agua-ink">(07)</span> Sobre Cala
+              Sobre Cala
             </p>
           </div>
           <h2
@@ -24,7 +24,7 @@ export function About() {
             data-reveal
             className="display text-[clamp(3rem,9vw,7.5rem)] lg:col-span-9"
           >
-            Escuchar, pensar, <span className="accent text-agua-deep">ejecutar.</span>
+            Escuchar, pensar, ejecutar.
           </h2>
         </div>
 
@@ -51,9 +51,8 @@ export function About() {
                 key={item.q}
                 data-reveal
                 style={revealDelay(i * 120)}
-                className="grid grid-cols-[2rem_1fr] gap-x-3 border-b border-line py-5"
+                className="border-b border-line py-5"
               >
-                <span className="label pt-1.5 text-agua-ink tabular">0{i + 1}</span>
                 <div>
                   <p className="display-wide text-[1.4rem] leading-tight sm:text-2xl">{item.q}</p>
                   <p className="mt-1.5 text-mute">{item.a}</p>

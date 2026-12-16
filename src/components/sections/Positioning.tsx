@@ -10,7 +10,7 @@ export function Positioning() {
           <div className="lg:col-span-3">
             <span aria-hidden="true" data-reveal="line" className="block h-px w-full bg-line" />
             <p className="label mt-4 text-mute">
-              <span className="text-agua-ink">(01)</span> Filosofía
+              Filosofía
             </p>
           </div>
 
@@ -21,7 +21,7 @@ export function Positioning() {
           >
             Menos <span className="strike text-mute">humo</span>.
             <br />
-            Más <span className="accent text-agua-deep">criterio.</span>
+            Más criterio.
           </h2>
         </div>
 

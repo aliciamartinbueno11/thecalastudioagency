@@ -6,7 +6,7 @@ export function Difference() {
     <section aria-labelledby="diferencia-title" className="relative overflow-hidden bg-ink py-24 text-cream lg:py-40">
       <div className="container-cala">
         <p className="label flex items-center gap-3 text-mute-dark">
-          <span className="text-agua">(06)</span> Diferencia
+          Diferencia
         </p>
 
         <h2 id="diferencia-title" className="mt-10 lg:mt-16">
@@ -21,7 +21,7 @@ export function Difference() {
             style={revealDelay(250)}
             className="display mt-4 block text-[clamp(2.6rem,10.5vw,7.5rem)] lg:mt-6 lg:text-[clamp(2.5rem,7.4vw,7.5rem)]"
           >
-            Necesitas el que <span className="accent text-agua">merece la pena.</span>
+            Necesitas el que merece la pena.
           </span>
         </h2>
 

@@ -7,12 +7,11 @@ export function Method() {
     <section aria-labelledby="metodo-title" className="bg-paper py-24 lg:py-36">
       <div className="container-cala">
         <SectionHeading
-          index="03"
           label="Cómo trabajamos"
           id="metodo-title"
           title={
             <>
-              Cuatro pasos. <span className="accent text-agua-deep">Siempre en este orden.</span>
+              Cuatro pasos. Siempre en este orden.
             </>
           }
         />

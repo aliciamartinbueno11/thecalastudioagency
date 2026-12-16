@@ -22,12 +22,12 @@ export function Area() {
           <div className="lg:col-span-3">
             <span aria-hidden="true" data-reveal="line" className="block h-px w-full bg-line" />
             <p className="label mt-4 text-mute">
-              <span className="text-agua-ink">(05)</span> Dónde estamos
+              Dónde estamos
             </p>
           </div>
           <div className="lg:col-span-9">
             <h2 id="zona-title" data-reveal className="display text-[clamp(3rem,10vw,8rem)]">
-              Cerca, <span className="accent text-agua-deep">de verdad.</span>
+              Cerca, de verdad.
             </h2>
             <p data-reveal style={revealDelay(120)} className="mt-8 max-w-xl text-xl leading-relaxed text-ink/80">
               Estamos en Nerja. Trabajamos con negocios de toda la Axarquía

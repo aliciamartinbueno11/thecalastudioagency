@@ -10,12 +10,11 @@ export function ServicesIndex() {
     <section aria-labelledby="servicios-title" className="py-24 lg:py-36">
       <div className="container-cala">
         <SectionHeading
-          index="02"
           label="Servicios"
           id="servicios-title"
           title={
             <>
-              Lo que hacemos, <span className="accent text-agua-deep">sin rodeos.</span>
+              Lo que hacemos, sin rodeos.
             </>
           }
           intro="Puedes contratar algo concreto o dejarnos todo el marketing. En los dos casos, con un plan detrás."
