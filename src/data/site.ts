@@ -13,7 +13,7 @@ export const site = {
    * WhatsApp del negocio, con prefijo de país y sin espacios ni «+» (p. ej. "34600000000").
    * Vacío = no se muestra el botón. Usa un número del negocio, no uno personal.
    */
-  whatsapp: "",
+  whatsapp: "34673164549",
   whatsappMessage: "Hola, vengo de la web de Cala Studio y me gustaría contaros mi proyecto.",
   // Coordenadas de Nerja redondeadas al minuto (~1,5 km): identifican el pueblo, no una dirección
   // Solo el pueblo: Cala Studio no tiene local abierto al público
