@@ -3,6 +3,7 @@ import { Area } from "@/components/sections/Area";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { Difference } from "@/components/sections/Difference";
 import { Hero } from "@/components/sections/Hero";
+import { LaunchOffer } from "@/components/sections/LaunchOffer";
 import { Method } from "@/components/sections/Method";
 import { Positioning } from "@/components/sections/Positioning";
 import { ServicesIndex } from "@/components/sections/ServicesIndex";
@@ -15,6 +16,7 @@ export default function HomePage() {
       <Hero />
       <Positioning />
       <ServicesIndex />
+      <LaunchOffer />
       <Method />
       <WorkShowcase />
       <Area />

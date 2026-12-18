@@ -9,6 +9,12 @@ export const site = {
   locale: "es_ES",
   email: "hola@thecalastudio.com",
   phone: "",
+  /**
+   * WhatsApp del negocio, con prefijo de país y sin espacios ni «+» (p. ej. "34600000000").
+   * Vacío = no se muestra el botón. Usa un número del negocio, no uno personal.
+   */
+  whatsapp: "",
+  whatsappMessage: "Hola, vengo de la web de Cala Studio y me gustaría contaros mi proyecto.",
   // Coordenadas de Nerja redondeadas al minuto (~1,5 km): identifican el pueblo, no una dirección
   // Solo el pueblo: Cala Studio no tiene local abierto al público
   location: "Nerja, Málaga",
@@ -43,3 +49,9 @@ export const cta = {
   // Versión corta para la cabecera (cabe en móvil)
   quote: { label: "Pedir presupuesto", short: "Presupuesto", href: "/contacto" },
 } as const;
+
+/** Enlace de WhatsApp con mensaje inicial, o null si no hay número configurado */
+export function whatsappUrl(message: string = site.whatsappMessage) {
+  const n = site.whatsapp.replace(/\D/g, "");
+  return n ? `https://wa.me/${n}?text=${encodeURIComponent(message)}` : null;
+}

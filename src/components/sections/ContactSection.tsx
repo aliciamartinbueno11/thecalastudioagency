@@ -1,4 +1,4 @@
-import { site } from "@/data/site";
+import { site, whatsappUrl } from "@/data/site";
 import { ContactForm } from "@/components/ui/ContactForm";
 
 type ContactSectionProps = {
@@ -8,6 +8,7 @@ type ContactSectionProps = {
 export function ContactSection({ as: Tag = "h2" }: ContactSectionProps) {
   // Como titular de página (h1) se muestra de inmediato: no espera a la animación de scroll
   const reveal = Tag === "h2" ? { "data-reveal": true } : {};
+  const whatsapp = whatsappUrl();
   return (
     <section id="contacto" aria-labelledby="contacto-title" className="bg-paper py-24 lg:py-36">
       <div className="container-cala grid gap-16 lg:grid-cols-12 lg:gap-8">
@@ -35,6 +36,22 @@ export function ContactSection({ as: Tag = "h2" }: ContactSectionProps) {
                 </a>
               </dd>
             </div>
+            {whatsapp && (
+              <div>
+                <dt className="label text-mute">O por WhatsApp</dt>
+                <dd className="mt-1">
+                  <a
+                    href={whatsapp}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-lg underline decoration-agua decoration-2 underline-offset-[6px] hover:text-agua-ink"
+                  >
+                    Abrir conversación
+                  </a>
+                  <span className="mt-1 block text-ink/70">Lo más rápido si prefieres no rellenar el formulario.</span>
+                </dd>
+              </div>
+            )}
             <div>
               <dt className="label text-mute">Qué pasa después</dt>
               <dd className="mt-1 text-ink/80">
